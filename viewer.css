@@ -1,0 +1,132 @@
+#engineering .cards .card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+#engineering .cards .card:hover,
+#engineering .cards .card:focus-within {
+  transform: translateY(-3px);
+  border-color: #69aaa8;
+}
+#engineering .cards small {
+  padding-bottom: 18px;
+}
+.more,
+.viewer button {
+  font:
+    700 14px "DM Sans",
+    sans-serif;
+  color: #356f70;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.more {
+  margin-top: auto;
+  padding: 14px 0 0;
+  text-align: left;
+  border-top: 1px solid #dcece9;
+}
+.more:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.viewer {
+  width: min(600px, 94vw);
+  max-height: 92dvh;
+  padding: 0;
+  border: 1px solid #c6e4e2;
+  border-radius: 15px;
+  background: #fffdfa;
+  color: #41595c;
+  box-shadow: 0 14px 65px #17313533;
+}
+.viewer::backdrop {
+  background: #233c47aa;
+  backdrop-filter: blur(5px);
+}
+body:has(.viewer[open]) {
+  overflow: hidden;
+}
+.viewer header,
+.viewer .controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #eef8f6;
+  padding: 6px 16px;
+  position: static;
+  height: auto;
+  font:
+    800 11px "DM Sans",
+    sans-serif;
+  letter-spacing: 0.13em;
+  color: #426f70;
+}
+.viewer button {
+  padding: 12px;
+  border-radius: 24px;
+}
+.viewer button:hover {
+  background: #d5ece8;
+}
+.viewer #exitView {
+  font-size: 23px;
+  line-height: 20px;
+}
+#piece {
+  padding: clamp(18px, 5vw, 36px);
+  line-height: 1.65;
+  font-size: 15px;
+}
+#piece h3,
+.artHeading {
+  font:
+    800 28px Fraunces,
+    Georgia,
+    serif;
+  color: #557574;
+  margin: 6px 0 14px;
+}
+#piece h4 {
+  margin: 20px 0 4px;
+  color: #975e61;
+}
+#piece p {
+  margin: 0;
+}
+#piece img {
+  display: block;
+  width: 100%;
+  height: 57dvh;
+  object-fit: contain;
+}
+#piece.art {
+  padding: 12px;
+  text-align: center;
+}
+#piece.art h3 {
+  font-size: 20px;
+  margin: 10px 0 2px;
+}
+#piece a {
+  color: #376f71;
+  font-size: 13px;
+}
+#instagram-gallery .gallery-thumbnail {
+  position: relative;
+  cursor: zoom-in;
+}
+#designs .gallery-thumbnail {
+  aspect-ratio: 4/5 !important;
+  cursor: zoom-in;
+}
+#designs .gallery-thumbnail img {
+  object-fit: contain !important;
+}
+#piece.art img {
+  height: min(68dvh, 710px);
+  margin-bottom: 8px;
+}
